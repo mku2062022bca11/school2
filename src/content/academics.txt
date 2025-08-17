@@ -1,0 +1,108 @@
+ 🧠 Hero Section
+Heading:
+
+Academic Excellence
+
+Subheading:
+
+Our comprehensive CBSE curriculum combined with innovative teaching methodologies ensures holistic development of every student.
+
+🏫 Our Academic Framework
+📘 Tabs (Section Titles):
+Curriculum
+
+Pedagogy
+
+Assessment
+
+Special Programs
+
+📚 Curriculum Section
+🟦 Primary (Classes I–V)
+English
+
+Hindi
+
+Mathematics
+
+Environmental Studies
+
+Computer Science
+
+Art & Craft
+
+Physical Education
+
+🟩 Middle (Classes VI–VIII)
+English
+
+Hindi
+
+Mathematics
+
+Science
+
+Social Studies
+
+Computer Science
+
+Sanskrit
+
+Art Education
+
+Physical Education
+
+🟥 Senior (Classes IX–XII)
+English Core
+
+Physics
+
+Chemistry
+
+Mathematics
+
+Biology
+
+Computer Science
+
+Economics
+
+Business Studies
+
+...and more
+
+🏆 Academic Achievements
+Heading:
+
+Our commitment to excellence is reflected in our students’ outstanding academic performance.
+
+💡 Highlights:
+100% Board Results
+
+Consistent excellent performance in CBSE board examinations
+
+National Rankings
+
+Students regularly rank in national competitive examinations
+
+International Recognition
+
+Participation and wins in international academic competitions
+
+University Admissions
+
+High acceptance rates in top universities and colleges
+
+📬 Footer Section
+School Name:
+QB365 Public School School
+
+Tagline:
+
+Nurturing young minds with excellence in CBSE education. Where learning meets innovation and every child’s potential is realized.
+
+Contact Info:
+📍 123 Education Lane, Knowledge City, Delhi 110001
+📞 +91 11 2345 6789
+📧 info@vritikainternational.edu.in
+

@@ -1,0 +1,62 @@
+  Hero Section
+Headline: "Connect With Us"
+Message: Inviting users to reach out for information or queries.
+
+📍 Visit Our Campus
+Location shown on a map:
+123 Education Lane, Knowledge City, Delhi 110001
+
+❓ Frequently Asked Questions
+Some sample questions include:
+
+What is the admission process for new students?
+
+What are the school timings?
+
+What is the fee structure?
+
+Do you provide transportation?
+
+What co-curricular activities are available?
+
+🏢 Department Contacts
+Contact info for key departments with phone numbers and emails:
+
+Admissions Office
+
+Academic Office
+
+Finance Department
+
+Human Resources
+
+Principal Office
+
+Transport Department
+
+🏫 Visit Our Campus - CTA
+Encourages users to:
+
+Schedule a Tour
+
+Learn About Admissions
+
+📄 Footer
+Includes:
+
+School address and general contact info
+
+Duplicate call-to-action buttons
+
+Quick links to pages like:
+
+Our Journey
+
+Academics
+
+Faculty
+
+Events
+
+Contact
+
