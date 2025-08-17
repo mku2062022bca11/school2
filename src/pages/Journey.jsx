@@ -57,7 +57,7 @@ const Journey = () => {
       <section
         className="min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'url("./public/Journey/JourneyImg1.jpg")',
+          backgroundImage: 'url("/Journey/JourneyImg1.jpg")'  ,
           backgroundBlendMode: "overlay",
           backgroundColor: "rgba(203, 198, 198, 0.9)",
         }}
