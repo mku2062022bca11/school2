@@ -58,7 +58,7 @@ const Journey = () => {
         className="min-h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat"
         style={{
           backgroundImage: 'url("/Journey/JourneyImg1.jpg")',
-          preload="auto"
+          preload:"auto"
           backgroundBlendMode: "overlay",
           backgroundColor: "rgba(203, 198, 198, 0.9)",
         }}
